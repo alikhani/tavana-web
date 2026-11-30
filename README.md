@@ -9,7 +9,7 @@ typsnitt eller CDN:er och inga formulär; sidan behandlar inga personuppgifter.
 ```
 /                       engelska (rot, primärspråk)
 ├── index.html          startsida (promosida, se "Startsidans upplägg")
-├── privacy.html        /privacy  – integritetspolicy (publicerad, version 1.0)
+├── privacy.html        /privacy  – integritetspolicy (publicerad, version 1.1)
 ├── terms.html          /terms    – användarvillkor (publicerade, version 1.0)
 ├── support.html        /support  – kontaktadress (mailto) och vanliga frågor
 ├── delete-account.html /delete-account – radera konto i appen eller via mejl
