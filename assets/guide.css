@@ -1,0 +1,160 @@
+.guide {
+  max-width: 800px;
+  padding-block: clamp(32px, 7vw, 88px);
+}
+
+.guide-intro h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  max-width: 16ch;
+}
+
+.guide-subtitle {
+  margin-bottom: 8px;
+  color: var(--brand);
+  font-weight: 650;
+}
+
+.guide-intro .lead {
+  margin-bottom: 20px;
+}
+
+.guide-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.guide-section {
+  margin-block-start: 44px;
+  scroll-margin-top: 85px;
+}
+
+.guide-section h2 {
+  font-size: clamp(1.7rem, 4.2vw, 2.5rem);
+}
+
+.guide-section > p {
+  margin-block: 12px;
+}
+
+.guide-pass,
+.guide-quick {
+  padding: clamp(16px, 4vw, 26px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.guide-pass {
+  margin-block: 18px;
+}
+
+.guide-pass > p {
+  margin: 0;
+}
+
+.guide-rest {
+  color: var(--text-2);
+  font-size: .9rem;
+}
+
+.guide-pass ol,
+.guide-quick ol {
+  margin: 12px 0 0;
+  padding-inline-start: 1.4em;
+}
+
+.guide-pass li + li {
+  border-top: 1px solid var(--border);
+}
+
+.guide-pass li {
+  padding-block: 10px;
+}
+
+.guide-pass small {
+  display: block;
+  color: var(--text-2);
+}
+
+.guide-quick {
+  background: var(--surface-muted);
+}
+
+.guide-quick > :last-child {
+  margin-bottom: 0;
+}
+
+.guide-app {
+  padding: clamp(16px, 4vw, 30px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.guide-app-steps {
+  padding-inline-start: 1.4em;
+  margin-block: 16px 20px;
+}
+
+.guide-app-steps > li {
+  padding-block: 18px;
+}
+
+.guide-app-steps > li::marker {
+  font-weight: 650;
+  color: var(--brand);
+}
+
+.guide-app-steps > li + li {
+  border-top: 1px solid var(--border);
+}
+
+.guide-app-steps h3 {
+  margin-bottom: 6px;
+}
+
+.guide-app-steps p {
+  margin-bottom: 0;
+}
+
+.guide-app-steps figure {
+  margin: 14px 0 0;
+  max-width: 280px;
+  min-width: 0;
+}
+
+.guide-app-steps img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-inner);
+}
+
+.guide-app-steps figcaption {
+  margin-top: 8px;
+  color: var(--text-2);
+  font-size: .85rem;
+}
+
+.guide-sources h2 {
+  font-size: 1.35rem;
+}
+
+.guide-sources p {
+  color: var(--text-2);
+  font-size: .9rem;
+}
+
+@media (min-width: 620px) {
+  .guide-app-step {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 20px;
+    align-items: start;
+  }
+
+  .guide-app-steps figure {
+    margin-top: 0;
+  }
+}
